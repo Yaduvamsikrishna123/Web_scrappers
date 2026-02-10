@@ -1,0 +1,19 @@
+server:
+  address: ":8081"
+
+scraper:
+  urls:
+    - "https://news.ycombinator.com/"
+    - "https://techcrunch.com/"
+    - "https://www.bbc.com/news"
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
+  request_timeout: "30s"
+
+storage:
+  type: "mongodb"  # or "file" for file-based storage
+  mongodb:
+    uri: "mongodb://localhost:27017"
+    database: "Web_scraper"
+    collection: "data"
+  file:
+    directory: "./data"
